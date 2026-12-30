@@ -3,7 +3,7 @@
 **2nd-Year B.Tech CSE Student @ Graphic Era University**  
 *Tech Lead @ TheDesignnovationHub · Full-Stack Builder · Creative Technologist*
 
-[LinkedIn](https://www.linkedin.com/in/saumya-agarwal-dev) · [LeetCode](https://leetcode.com/u/saumyaagarwal18/) · [Email](mailto:saumyaagarwal186@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/saumya-agarwal-dev) · [Email](mailto:saumyaagarwal186@gmail.com)
 
 ---
 
